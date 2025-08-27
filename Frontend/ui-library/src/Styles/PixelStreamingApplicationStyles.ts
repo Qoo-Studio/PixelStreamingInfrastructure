@@ -154,7 +154,7 @@ export class PixelStreamingApplicationStyle {
             left: '2%',
             fontFamily: "'Michroma', sans-serif",
             pointerEvents: 'all',
-            display: 'block'
+            display: 'none'
         },
         '#controls>*': {
             marginBottom: '0.5rem',
